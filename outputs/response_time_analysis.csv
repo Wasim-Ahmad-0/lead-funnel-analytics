@@ -1,0 +1,4 @@
+response_bucket_order,response_time_bucket,contacted_leads,avg_response_hours,qualified,qualification_rate_pct,closed_won,win_rate_pct,revenue_won
+1,<2 hrs,2745,1.05,1525,55.56,451,16.43,3262671.00
+2,2-24 hrs,4138,13.21,1619,39.13,427,10.32,3189856.52
+3,>24 hrs,2689,60.43,509,18.93,148,5.50,1118419.45

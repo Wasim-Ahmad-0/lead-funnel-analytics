@@ -1,0 +1,6 @@
+stage_order,stage_name,lead_count,stage_conversion_pct,stage_dropoff_pct,cumulative_conversion_pct,leads_lost_from_prev
+1,Lead Created,11965,100.00,0.00,100.00,0
+2,Contacted,9572,80.00,20.00,80.00,2393
+3,Qualified,3653,38.16,61.84,30.53,5919
+4,Proposal Sent,2391,65.45,34.55,19.98,1262
+5,Closed Won,1026,42.91,57.09,8.58,1365

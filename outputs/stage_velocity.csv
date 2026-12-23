@@ -1,0 +1,6 @@
+transition_order,stage_transition,avg_days,median_days
+1,Created -> Contacted,0.63,0.23
+2,Contacted -> Qualified,3.31,3.41
+3,Qualified -> Proposal,4.50,4.54
+4,Proposal -> Closed Won,25.52,25.40
+5,Total Cycle (Created -> Won),33.96,33.50
